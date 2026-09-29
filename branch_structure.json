@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feat/issue-901-feat-frontend-campaign-accessibility-high",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feat/issue-901-feat-frontend-campaign-accessibility-high": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feat/issue-901-feat-frontend-campaign-accessibility-high",
+    "origin"
+  ]
+}
